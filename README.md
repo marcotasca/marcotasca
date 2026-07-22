@@ -1,6 +1,6 @@
 ## Marco Tasca
 
-**Backend engineer — Java / Spring Boot.** Based near Venice, Italy.
+**Backend engineer - Java / Spring Boot.** Based near Venice, Italy.
 
 I build and maintain backend systems. A good part of my work is the unglamorous
 kind: keeping software that is already in production alive and current, version
