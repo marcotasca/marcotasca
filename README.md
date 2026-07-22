@@ -3,7 +3,7 @@
 **Backend engineer — Java / Spring Boot.** Based near Venice, Italy.
 
 I build and maintain backend systems. A good part of my work is the unglamorous
-kind: keeping software that is already in production alive and current — version
+kind: keeping software that is already in production alive and current, version
 upgrades, security patches, bug fixes, and making systems that were never meant
 to talk to each other exchange data reliably.
 
@@ -22,7 +22,7 @@ and backend services integrated with industrial machines and production workflow
 `Java` · `Spring Boot` · `Spring Cloud` · `Resilience4j` · `OAuth2 / JWT` ·
 `MySQL` · `MongoDB` · `Kafka` · `Docker`
 
-No strong opinions about languages — I've shipped in PHP, TypeScript and Python
+No strong opinions about languages, I've shipped in PHP, TypeScript and Python
 when the job called for it.
 
 ### How I work
