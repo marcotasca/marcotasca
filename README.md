@@ -12,10 +12,10 @@ and backend services integrated with industrial machines and production workflow
 
 ### What I do
 
-- **Legacy maintenance** — bug fixing, security patches, framework and runtime
+- **Legacy maintenance** - bug fixing, security patches, framework and runtime
   upgrades (Java 8 → 17, Spring Boot 2 → 3, major framework versions)
-- **System integrations** — ERP ↔ e-commerce, third-party APIs, data import/export
-- **Backend development** — REST APIs, authentication (OAuth2 / JWT), database design
+- **System integrations** - ERP ↔ e-commerce, third-party APIs, data import/export
+- **Backend development** - REST APIs, authentication (OAuth2 / JWT), database design
 
 ### Stack
 
