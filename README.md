@@ -1,46 +1,40 @@
 ## Marco Tasca
 
-**Backend engineer - Java / Spring Boot.** Based near Venice, Italy.
+**Backend developer - Java / Spring Boot.** Based near Venice, Italy.
 
-I build and maintain backend systems. A good part of my work is the unglamorous
-kind: keeping software that is already in production alive and current, version
-upgrades, security patches, bug fixes, and making systems that were never meant
-to talk to each other exchange data reliably.
+I build and maintain backend systems: management software, APIs, and
+integrations between systems that were never meant to talk to each other.
 
-7+ years on enterprise backends. Most recently a company CRM built from scratch
-and backend services integrated with industrial machines and production workflows.
+7+ years at a biomedical technology company, where I built on my own the CRM
+used by every department, and the backend of a heart-rate wearable for
+professional athletes. Now studying Computer Science at Ca' Foscari.
 
 ### What I do
 
-- **Legacy maintenance** - bug fixing, security patches, framework and runtime
-  upgrades (Java 8 → 17, Spring Boot 2 → 3, major framework versions)
-- **System integrations** - ERP ↔ e-commerce, third-party APIs, data import/export
 - **Backend development** - REST APIs, authentication (OAuth2 / JWT), database design
+- **System integrations** - ERP, e-commerce, payments, email and SMS, third-party APIs
+- **Maintenance** - bug fixing, server migrations, software inherited from others
 
 ### Stack
 
-`Java` · `Spring Boot` · `Spring Cloud` · `Resilience4j` · `OAuth2 / JWT` ·
-`MySQL` · `MongoDB` · `Kafka` · `Docker`
+`Java` · `Spring Boot` · `Spring Security` · `Spring Cloud` · `Hibernate` ·
+`Resilience4j` · `PostgreSQL` · `MySQL` · `MongoDB` · `Docker` · `Nginx` ·
+`GitHub Actions`
 
 No strong opinions about languages, I've shipped in PHP, TypeScript and Python
 when the job called for it.
 
 ### How I work
 
-Asynchronously, evenings and weekends, on fixed-scope deliverables with a fixed
-price. For systems already in production this tends to be an advantage:
-maintenance windows are out of hours anyway, and your team doesn't have to
-coordinate with me to get the work done.
-
-Available for subcontracting to software houses and agencies, and for direct
-work with SMEs. *Disponibile per collaborazioni in Veneto.*
+I talk to the people who will use the software before writing it, I review what
+I deliver, and I leave everything documented.
 
 ### Pinned projects
 
-- **[spring-security](https://github.com/marcotasca/spring-security)** — Spring Boot
-  authentication: JWT, OAuth2, role-based access control.
 - **[candido-server](https://github.com/candido-corp/candido-server)** — Spring Boot
-  service exposing the platform APIs.
+  APIs of Candido, a platform for job applications built with a small team.
+- **[candido-client](https://github.com/candido-corp/candido-client)** — its React
+  and TypeScript frontend.
 
 ---
 
